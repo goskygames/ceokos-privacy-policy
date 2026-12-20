@@ -1,1 +1,0 @@
-# ceokos-privacy-policy
